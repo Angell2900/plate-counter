@@ -358,6 +358,8 @@ $('imp').onchange = async () => {
   $('imp').value = '';
 };
 
+$('editT').onclick = () => { location.hash = 'progress'; setTimeout(() => { $('tK').scrollIntoView({ block: 'center' }); $('tK').focus(); }, 50); };
+
 // ---------- start ----------
 $('meal').value = mealNow();
 render(); renderHits(); renderRecent(); route();

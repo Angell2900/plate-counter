@@ -92,3 +92,4 @@ body:not([data-v=today]) header .big{margin-top:10px}
 body:not([data-v=today]) header .big strong{font-size:40px}
 body:not([data-v=today]) header{padding-bottom:14px}
 html{scroll-padding-bottom:90px}
+header button.edit{background:transparent;color:inherit;border-color:currentColor;min-height:36px;font-size:14px;padding:0 12px;margin-left:auto;align-self:center}
